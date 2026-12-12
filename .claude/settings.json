@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": ["Read", "Grep", "Glob"],
+    "ask": ["Bash", "Write", "Edit", "WebFetch"],
+    "deny": ["Read(.env*)", "Bash(rm -rf:*)", "Bash(git push --force:*)"]
+  }
+}
